@@ -181,6 +181,14 @@ MonoBehaviour:
     m_Localized: Undo a move, or restart this level.
     m_Metadata:
       m_Items: []
+  - m_Id: 106788544667650
+    m_Localized: "SCREEN RESOLUTION"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 106788544667651
+    m_Localized: "APPLY"
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

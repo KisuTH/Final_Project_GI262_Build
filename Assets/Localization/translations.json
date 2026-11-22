@@ -199,6 +199,8 @@
       "key": "MoveLimitBody",
       "en": "Undo a move, or restart this level.",
       "th": "ย้อนกลับหนึ่งครั้ง หรือเริ่มด่านนี้ใหม่"
-    }
+    },
+    {"key": "Resolution", "en": "SCREEN RESOLUTION", "th": "ความละเอียดหน้าจอ"},
+    {"key": "ApplyResolution", "en": "APPLY", "th": "นำไปใช้"}
   ]
 }
