@@ -92,15 +92,15 @@ namespace ColorShiftKnight.Gameplay
             float aspect = _characterImage.sprite != null
                 ? _characterImage.sprite.rect.height / _characterImage.sprite.rect.width
                 : 702f / 404f;
-            // Reaction sheets include extra transparent space above the visible character.
-            float height = (characterHeight > 0f ? characterHeight : 758.4f) * .8f;
+            // Match the reaction character height while preserving the hint sprite proportions.
+            float height = characterHeight > 0f ? characterHeight : 758.4f;
             float width = height / aspect;
             _character.sizeDelta = new Vector2(width, height);
             _character.anchorMin = _character.anchorMax = Vector2.zero;
-            // Slide in from the left edge, facing toward the board.
+            // Keep the character in place while the message plate slides.
             _character.pivot = Vector2.zero;
             _character.localScale = Vector3.one;
-            _character.anchoredPosition = new Vector2(Mathf.Lerp(-width - 30f, characterPosition.x, progress), characterPosition.y);
+            _character.anchoredPosition = characterPosition;
         }
 
         public void Hide()
