@@ -1,0 +1,417 @@
+fileFormatVersion: 2
+guid: 24dac6a182cdb5e4b8ac94e520428a7f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2622187745998484388
+    second: Knight_Idel1_0
+  - first:
+      213: -6074910125621445088
+    second: Knight_Idel1_1
+  - first:
+      213: 7471325575612983638
+    second: Knight_Idel1_2
+  - first:
+      213: -6757249840016401807
+    second: Knight_Idel1_3
+  - first:
+      213: 4830202902610990759
+    second: Knight_Idel1_4
+  - first:
+      213: 5673210907109113504
+    second: Knight_Idel1_5
+  - first:
+      213: -254104179239367588
+    second: Knight_Idel1_6
+  - first:
+      213: -6455520228374152507
+    second: Knight_Idel1_7
+  - first:
+      213: -7304894013094279834
+    second: Knight_Idel1_8
+  - first:
+      213: -871294908373372804
+    second: Knight_Idel1_9
+  - first:
+      213: 6491291567248470537
+    second: Knight_Idel1_10
+  - first:
+      213: 6763676210727469937
+    second: Knight_Idel1_11
+  - first:
+      213: 8301522883966187118
+    second: Knight_Idel1_12
+  - first:
+      213: 429956614508701832
+    second: Knight_Idel1_13
+  - first:
+      213: -2981397795626928136
+    second: Knight_Idel1_14
+  - first:
+      213: -2152400972355875759
+    second: Knight_Idel1_15
+  - first:
+      213: 2928868098307098635
+    second: Knight_Idel1_16
+  - first:
+      213: 5434289330041234442
+    second: Knight_Idel1_17
+  - first:
+      213: 4678175203231547954
+    second: Knight_Idel1_18
+  - first:
+      213: -6815707073483976841
+    second: Knight_Idel1_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Knight_Idel1_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 186
+        width: 864
+        height: 892
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cc061532e1c9bd0800000000000000
+      internalID: -2622187745998484388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_2
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 186
+        width: 864
+        height: 890
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659e3b7b60b7fa760800000000000000
+      internalID: 7471325575612983638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_4
+      rect:
+        serializedVersion: 2
+        x: 2130
+        y: 186
+        width: 864
+        height: 885
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6503bc2f3580340800000000000000
+      internalID: 4830202902610990759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_6
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 186
+        width: 864
+        height: 879
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cce74689d397cf0800000000000000
+      internalID: -254104179239367588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_8
+      rect:
+        serializedVersion: 2
+        x: 4387
+        y: 186
+        width: 864
+        height: 874
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66543ab199dcf9a90800000000000000
+      internalID: -7304894013094279834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_10
+      rect:
+        serializedVersion: 2
+        x: 5525
+        y: 186
+        width: 864
+        height: 872
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902755fb943b51a50800000000000000
+      internalID: 6491291567248470537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_12
+      rect:
+        serializedVersion: 2
+        x: 6629
+        y: 186
+        width: 864
+        height: 874
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66b491641fe43370800000000000000
+      internalID: 8301522883966187118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_14
+      rect:
+        serializedVersion: 2
+        x: 7751
+        y: 186
+        width: 864
+        height: 879
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f736814082ff96d0800000000000000
+      internalID: -2981397795626928136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_16
+      rect:
+        serializedVersion: 2
+        x: 8905
+        y: 186
+        width: 864
+        height: 885
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b088191840e65a820800000000000000
+      internalID: 2928868098307098635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_Idel1_18
+      rect:
+        serializedVersion: 2
+        x: 9960
+        y: 186
+        width: 864
+        height: 890
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23248a1bf873ce040800000000000000
+      internalID: 4678175203231547954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2ef2933125481944bacb92ac8d4c957f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Knight_Idel1_0: -2622187745998484388
+      Knight_Idel1_1: -6074910125621445088
+      Knight_Idel1_10: 6491291567248470537
+      Knight_Idel1_11: 6763676210727469937
+      Knight_Idel1_12: 8301522883966187118
+      Knight_Idel1_13: 429956614508701832
+      Knight_Idel1_14: -2981397795626928136
+      Knight_Idel1_15: -2152400972355875759
+      Knight_Idel1_16: 2928868098307098635
+      Knight_Idel1_17: 5434289330041234442
+      Knight_Idel1_18: 4678175203231547954
+      Knight_Idel1_19: -6815707073483976841
+      Knight_Idel1_2: 7471325575612983638
+      Knight_Idel1_3: -6757249840016401807
+      Knight_Idel1_4: 4830202902610990759
+      Knight_Idel1_5: 5673210907109113504
+      Knight_Idel1_6: -254104179239367588
+      Knight_Idel1_7: -6455520228374152507
+      Knight_Idel1_8: -7304894013094279834
+      Knight_Idel1_9: -871294908373372804
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

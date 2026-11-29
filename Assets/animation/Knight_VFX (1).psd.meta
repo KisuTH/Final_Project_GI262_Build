@@ -1,0 +1,329 @@
+fileFormatVersion: 2
+guid: 26762249eaec88e43bca2de9f851f2f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2274668335508484705
+    second: Knight_VFX (1)_0
+  - first:
+      213: 2294144172665625584
+    second: Knight_VFX (1)_1
+  - first:
+      213: -1891651623724613700
+    second: Knight_VFX (1)_2
+  - first:
+      213: -2218318886856016905
+    second: Knight_VFX (1)_3
+  - first:
+      213: 4410756936945807235
+    second: Knight_VFX (1)_4
+  - first:
+      213: -6326610839972125059
+    second: Knight_VFX (1)_5
+  - first:
+      213: 7807166263705588855
+    second: Knight_VFX (1)_6
+  - first:
+      213: -6284948158465143039
+    second: Knight_VFX (1)_7
+  - first:
+      213: 1218097183275404833
+    second: Knight_VFX (1)_8
+  - first:
+      213: 7077500204405779343
+    second: Knight_VFX (1)_9
+  - first:
+      213: 2747051986224549234
+    second: Knight_VFX (1)_10
+  - first:
+      213: 8917660368434265886
+    second: Knight_VFX (1)_11
+  - first:
+      213: 4998649247926797228
+    second: Knight_VFX (1)_12
+  - first:
+      213: 8920860700082938460
+    second: Knight_VFX (1)_13
+  - first:
+      213: -4271419173048703724
+    second: Knight_VFX (1)_14
+  - first:
+      213: -5592099999401212298
+    second: Knight_VFX (1)_15
+  - first:
+      213: -4063209058032367204
+    second: Knight_VFX (1)_16
+  - first:
+      213: 2946422086911742648
+    second: Knight_VFX (1)_17
+  - first:
+      213: -4283548943143678402
+    second: Knight_VFX (1)_18
+  - first:
+      213: 5314471180461050719
+    second: Knight_VFX (1)_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Knight_VFX (1)_4
+      rect:
+        serializedVersion: 2
+        x: 6494
+        y: 568
+        width: 1169
+        height: 1111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fae31a018263d30800000000000000
+      internalID: 4410756936945807235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_VFX (1)_0
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 595
+        width: 996
+        height: 1308
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864f82f4c297bc84e9dd8ef3198a9a26
+      internalID: -2274668335508484705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_VFX (1)_1
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 500
+        width: 1524
+        height: 1339
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddc193454b6f40740983d0bcbf9f6ba3
+      internalID: 2294144172665625584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_VFX (1)_2
+      rect:
+        serializedVersion: 2
+        x: 3615
+        y: 644
+        width: 1093
+        height: 1059
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ccd906f573bfc545a1db147e134dc45
+      internalID: -1891651623724613700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_VFX (1)_3
+      rect:
+        serializedVersion: 2
+        x: 5102
+        y: 602
+        width: 1032
+        height: 1077
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c9829ef03ed97c428261d78b4b7420d
+      internalID: -2218318886856016905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Knight_VFX (1)_5
+      rect:
+        serializedVersion: 2
+        x: 8030
+        y: 595
+        width: 1207
+        height: 1093
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c67ed240332ac44bf99c1619e9db60
+      internalID: -6326610839972125059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: db641706aabc7224ab69c495b42f7896
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Knight_VFX (1)_0: -2274668335508484705
+      Knight_VFX (1)_1: 2294144172665625584
+      Knight_VFX (1)_10: 2747051986224549234
+      Knight_VFX (1)_11: 8917660368434265886
+      Knight_VFX (1)_12: 4998649247926797228
+      Knight_VFX (1)_13: 8920860700082938460
+      Knight_VFX (1)_14: -4271419173048703724
+      Knight_VFX (1)_15: -5592099999401212298
+      Knight_VFX (1)_16: -4063209058032367204
+      Knight_VFX (1)_17: 2946422086911742648
+      Knight_VFX (1)_18: -4283548943143678402
+      Knight_VFX (1)_19: 5314471180461050719
+      Knight_VFX (1)_2: -1891651623724613700
+      Knight_VFX (1)_3: -2218318886856016905
+      Knight_VFX (1)_4: 4410756936945807235
+      Knight_VFX (1)_5: -6326610839972125059
+      Knight_VFX (1)_6: 7807166263705588855
+      Knight_VFX (1)_7: -6284948158465143039
+      Knight_VFX (1)_8: 1218097183275404833
+      Knight_VFX (1)_9: 7077500204405779343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
