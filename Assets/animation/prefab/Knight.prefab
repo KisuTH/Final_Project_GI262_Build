@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 8930917183643764391}
   - component: {fileID: 7108739834463679581}
   m_Layer: 0
-  m_Name: Knight_Idel1_0
+  m_Name: Knight
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
