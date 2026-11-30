@@ -45,6 +45,10 @@ namespace ColorShiftKnight.Gameplay
         public float WalkFps = 12f;
         public float KingFps = 20f;
 
+        [Header("Sound (empty = Resources/Audio/KnightMove)")]
+        public AudioClip KnightMoveSound;
+        private AudioSource _sfx;
+
         [Header("Ambient fog behind the board")]
         public bool ShowFog = true;
 
@@ -493,10 +497,25 @@ namespace ColorShiftKnight.Gameplay
 
             // The knight plays the walk animation after a move, then goes back to idle.
             bool moved = (result != MoveResult.Invalid && result != MoveResult.Rejected);
+            if (moved) PlayKnightMoveSound();
             if (moved && WalkFrames != null && WalkFrames.Length > 0 && KnightFrames != null && KnightFrames.Length > 0)
             {
                 _cellAnimators[_game.State.Knight].PlayOnce(WalkFrames, WalkFps, KnightFrames, KnightFps);
             }
+        }
+
+        private void PlayKnightMoveSound()
+        {
+            if (KnightMoveSound == null) KnightMoveSound = Resources.Load<AudioClip>("Audio/KnightMove");
+            if (KnightMoveSound == null) return;
+            if (_sfx == null)
+            {
+                _sfx = gameObject.AddComponent<AudioSource>();
+                _sfx.playOnAwake = false;
+                gameObject.AddComponent<AudioVolumeChannel>(); // follows the Effect volume slider
+            }
+            _sfx.pitch = UnityEngine.Random.Range(0.92f, 1.08f); // small variation so repeated moves don't sound identical
+            _sfx.PlayOneShot(KnightMoveSound);
         }
 
         private void OnUndo()
