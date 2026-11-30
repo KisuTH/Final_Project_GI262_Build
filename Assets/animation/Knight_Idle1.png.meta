@@ -1,58 +1,67 @@
 fileFormatVersion: 2
-guid: 93d2c649469bbf04eaed0758dca3e2b9
+guid: 24dac6a182cdb5e4b8ac94e520428a7f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7387490611351386857
-    second: king_Idel_0
+      213: -2622187745998484388
+    second: Knight_Idel1_0
   - first:
-      213: -2697014807626534257
-    second: king_Idel_1
+      213: -6074910125621445088
+    second: Knight_Idel1_1
   - first:
-      213: -2321810568441465057
-    second: king_Idel_2
+      213: 7471325575612983638
+    second: Knight_Idel1_2
   - first:
-      213: 9209840488019976898
-    second: king_Idel_3
+      213: -6757249840016401807
+    second: Knight_Idel1_3
   - first:
-      213: 7830024964081154726
-    second: king_Idel_4
+      213: 4830202902610990759
+    second: Knight_Idel1_4
   - first:
-      213: -2131646218298122004
-    second: king_Idel_5
+      213: 5673210907109113504
+    second: Knight_Idel1_5
   - first:
-      213: 4178568671598197030
-    second: king_Idel_6
+      213: -254104179239367588
+    second: Knight_Idel1_6
   - first:
-      213: 7951527217666310883
-    second: king_Idel_7
+      213: -6455520228374152507
+    second: Knight_Idel1_7
   - first:
-      213: 8090973013911505714
-    second: king_Idel_8
+      213: -7304894013094279834
+    second: Knight_Idel1_8
   - first:
-      213: -4808525464202210756
-    second: king_Idel_9
+      213: -871294908373372804
+    second: Knight_Idel1_9
   - first:
-      213: 530131809060773344
-    second: king_Idel_10
+      213: 6491291567248470537
+    second: Knight_Idel1_10
   - first:
-      213: 2830402395656982022
-    second: king_Idel_11
+      213: 6763676210727469937
+    second: Knight_Idel1_11
   - first:
-      213: -4016878007274455718
-    second: king_Idel_12
+      213: 8301522883966187118
+    second: Knight_Idel1_12
   - first:
-      213: -4475704589912528603
-    second: king_Idel_13
+      213: 429956614508701832
+    second: Knight_Idel1_13
   - first:
-      213: 33576264546244815
-    second: king_Idel_14
+      213: -2981397795626928136
+    second: Knight_Idel1_14
   - first:
-      213: -5251783587006869186
-    second: king_Idel_15
+      213: -2152400972355875759
+    second: Knight_Idel1_15
   - first:
-      213: 6416451068555718372
-    second: king_Idel_16
+      213: 2928868098307098635
+    second: Knight_Idel1_16
+  - first:
+      213: 5434289330041234442
+    second: Knight_Idel1_17
+  - first:
+      213: 4678175203231547954
+    second: Knight_Idel1_18
+  - first:
+      213: -6815707073483976841
+    second: Knight_Idel1_19
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -144,17 +153,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: king_Idel_0
+      name: Knight_Idel1_0
       rect:
         serializedVersion: 2
-        x: 57
-        y: 143
-        width: 246
-        height: 420
+        x: 31
+        y: 186
+        width: 864
+        height: 892
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -163,20 +185,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 9eaf1270293a58660800000000000000
-      internalID: 7387490611351386857
+      spriteID: c5cc061532e1c9bd0800000000000000
+      internalID: -2622187745998484388
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_2
+      name: Knight_Idel1_2
       rect:
         serializedVersion: 2
-        x: 442
-        y: 137
-        width: 246
-        height: 419
+        x: 1033
+        y: 186
+        width: 864
+        height: 890
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -185,20 +207,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f177c48e69547cfd0800000000000000
-      internalID: -2321810568441465057
+      spriteID: 659e3b7b60b7fa760800000000000000
+      internalID: 7471325575612983638
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_4
+      name: Knight_Idel1_4
       rect:
         serializedVersion: 2
-        x: 841
-        y: 127
-        width: 252
-        height: 415
+        x: 2130
+        y: 186
+        width: 864
+        height: 885
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -207,20 +229,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6aa7f763836d9ac60800000000000000
-      internalID: 7830024964081154726
+      spriteID: 7a6503bc2f3580340800000000000000
+      internalID: 4830202902610990759
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_5
+      name: Knight_Idel1_6
       rect:
         serializedVersion: 2
-        x: 1233
-        y: 111
-        width: 246
-        height: 411
+        x: 3287
+        y: 186
+        width: 864
+        height: 879
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -229,20 +251,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ce02983fe0fda62e0800000000000000
-      internalID: -2131646218298122004
+      spriteID: c5cce74689d397cf0800000000000000
+      internalID: -254104179239367588
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_6
+      name: Knight_Idel1_8
       rect:
         serializedVersion: 2
-        x: 1618
-        y: 101
-        width: 252
-        height: 408
+        x: 4387
+        y: 186
+        width: 864
+        height: 874
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -251,20 +273,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 629bf2c51124df930800000000000000
-      internalID: 4178568671598197030
+      spriteID: 66543ab199dcf9a90800000000000000
+      internalID: -7304894013094279834
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_7
+      name: Knight_Idel1_10
       rect:
         serializedVersion: 2
-        x: 1995
-        y: 105
-        width: 252
-        height: 406
+        x: 5525
+        y: 186
+        width: 864
+        height: 872
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -273,20 +295,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3e2c9de10ef795e60800000000000000
-      internalID: 7951527217666310883
+      spriteID: 902755fb943b51a50800000000000000
+      internalID: 6491291567248470537
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_8
+      name: Knight_Idel1_12
       rect:
         serializedVersion: 2
-        x: 2392
-        y: 94
-        width: 246
-        height: 408
+        x: 6629
+        y: 186
+        width: 864
+        height: 874
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -295,20 +317,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 23b877d9619e84070800000000000000
-      internalID: 8090973013911505714
+      spriteID: e66b491641fe43370800000000000000
+      internalID: 8301522883966187118
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_9
+      name: Knight_Idel1_14
       rect:
         serializedVersion: 2
-        x: 2806
-        y: 107
-        width: 246
-        height: 411
+        x: 7751
+        y: 186
+        width: 864
+        height: 879
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -317,20 +339,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c329ec4219fa44db0800000000000000
-      internalID: -4808525464202210756
+      spriteID: 8f736814082ff96d0800000000000000
+      internalID: -2981397795626928136
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_10
+      name: Knight_Idel1_16
       rect:
         serializedVersion: 2
-        x: 3177
-        y: 106
-        width: 246
-        height: 415
+        x: 8905
+        y: 186
+        width: 864
+        height: 885
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -339,20 +361,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0edd33352186b5700800000000000000
-      internalID: 530131809060773344
+      spriteID: b088191840e65a820800000000000000
+      internalID: 2928868098307098635
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: king_Idel_11
+      name: Knight_Idel1_18
       rect:
         serializedVersion: 2
-        x: 3524
-        y: 96
-        width: 246
-        height: 419
+        x: 9960
+        y: 186
+        width: 864
+        height: 890
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -361,30 +383,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 60e8c849bfb974720800000000000000
-      internalID: 2830402395656982022
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: king_Idel_14
-      rect:
-        serializedVersion: 2
-        x: 3424
-        y: 219
-        width: 6
-        height: 9
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: fc8d9294f69477000800000000000000
-      internalID: 33576264546244815
+      spriteID: 23248a1bf873ce040800000000000000
+      internalID: 4678175203231547954
       vertices: []
       indices: 
       edges: []
@@ -393,7 +393,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 522db712041151047834195166a5570a
+    spriteID: 2ef2933125481944bacb92ac8d4c957f
     internalID: 0
     vertices: []
     indices: 
@@ -403,23 +403,26 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      king_Idel_0: 7387490611351386857
-      king_Idel_1: -2697014807626534257
-      king_Idel_10: 530131809060773344
-      king_Idel_11: 2830402395656982022
-      king_Idel_12: -4016878007274455718
-      king_Idel_13: -4475704589912528603
-      king_Idel_14: 33576264546244815
-      king_Idel_15: -5251783587006869186
-      king_Idel_16: 6416451068555718372
-      king_Idel_2: -2321810568441465057
-      king_Idel_3: 9209840488019976898
-      king_Idel_4: 7830024964081154726
-      king_Idel_5: -2131646218298122004
-      king_Idel_6: 4178568671598197030
-      king_Idel_7: 7951527217666310883
-      king_Idel_8: 8090973013911505714
-      king_Idel_9: -4808525464202210756
+      Knight_Idel1_0: -2622187745998484388
+      Knight_Idel1_1: -6074910125621445088
+      Knight_Idel1_10: 6491291567248470537
+      Knight_Idel1_11: 6763676210727469937
+      Knight_Idel1_12: 8301522883966187118
+      Knight_Idel1_13: 429956614508701832
+      Knight_Idel1_14: -2981397795626928136
+      Knight_Idel1_15: -2152400972355875759
+      Knight_Idel1_16: 2928868098307098635
+      Knight_Idel1_17: 5434289330041234442
+      Knight_Idel1_18: 4678175203231547954
+      Knight_Idel1_19: -6815707073483976841
+      Knight_Idel1_2: 7471325575612983638
+      Knight_Idel1_3: -6757249840016401807
+      Knight_Idel1_4: 4830202902610990759
+      Knight_Idel1_5: 5673210907109113504
+      Knight_Idel1_6: -254104179239367588
+      Knight_Idel1_7: -6455520228374152507
+      Knight_Idel1_8: -7304894013094279834
+      Knight_Idel1_9: -871294908373372804
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

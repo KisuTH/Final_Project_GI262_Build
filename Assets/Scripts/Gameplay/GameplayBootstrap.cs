@@ -37,6 +37,17 @@ namespace ColorShiftKnight.Gameplay
         public Sprite ButtonSprite;
         public Sprite PanelSprite;
 
+        [Header("Piece animation (filled by the menu Color-Shift Knight/Assign Piece Animation)")]
+        public Sprite[] KnightFrames;
+        public Sprite[] KingFrames;
+        public Sprite[] WalkFrames;
+        public float KnightFps = 12f;
+        public float WalkFps = 12f;
+        public float KingFps = 20f;
+
+        [Header("Ambient fog behind the board")]
+        public bool ShowFog = true;
+
         [Header("Hint helper art")]
         public Sprite[] HintCharacterFrames = new Sprite[2];
         public Sprite HintFirstPlateSprite;
@@ -48,6 +59,7 @@ namespace ColorShiftKnight.Gameplay
 
         private QuadGraphic[] _cellImages = new QuadGraphic[CellCount];
         private Image[] _cellPieces = new Image[CellCount];
+        private PieceFrameAnimator[] _cellAnimators = new PieceFrameAnimator[CellCount];
         private Button[] _cellButtons = new Button[CellCount];
         private Vector2[] _cellSize = new Vector2[CellCount];
 
@@ -242,6 +254,13 @@ namespace ColorShiftKnight.Gameplay
                 art.raycastTarget = false;
             }
 
+            // Slow drifting fog on the sides, above the picture and below the squares, pieces, panels and the reaction character.
+            if (ShowFog)
+            {
+                GameObject fogGo = NewRect("AmbientFog", root, Vector2.zero, Vector2.zero);
+                fogGo.AddComponent<AmbientFog>().Build();
+            }
+
             // 36 clickable squares placed on the painted squares. Row 0 is the top row (Goal F1 is top-right).
             Vector2[] centers = new Vector2[CellCount];
             for (int i = 0; i < CellCount; i++)
@@ -287,6 +306,7 @@ namespace ColorShiftKnight.Gameplay
                 pieceImg.raycastTarget = false;
                 pieceImg.enabled = false;
                 _cellPieces[i] = pieceImg;
+                _cellAnimators[i] = pieceImg.gameObject.AddComponent<PieceFrameAnimator>();
             }
 
             // Column letters and row numbers around the board
@@ -470,6 +490,13 @@ namespace ColorShiftKnight.Gameplay
                 ShowOverlay("MOVE LIMIT REACHED", "Undo a move, or restart this level.", false);
             }
             Refresh();
+
+            // The knight plays the walk animation after a move, then goes back to idle.
+            bool moved = (result != MoveResult.Invalid && result != MoveResult.Rejected);
+            if (moved && WalkFrames != null && WalkFrames.Length > 0 && KnightFrames != null && KnightFrames.Length > 0)
+            {
+                _cellAnimators[_game.State.Knight].PlayOnce(WalkFrames, WalkFps, KnightFrames, KnightFps);
+            }
         }
 
         private void OnUndo()
@@ -605,6 +632,28 @@ namespace ColorShiftKnight.Gameplay
                     piece = GoalSprite;
                 }
 
+                // The knight and the king play their animation when frames are assigned.
+                Sprite[] frames = null;
+                float fps = 12f;
+                if (isKnight && KnightFrames != null && KnightFrames.Length > 0)
+                {
+                    frames = KnightFrames;
+                    fps = KnightFps;
+                }
+                else if (isKing && KingFrames != null && KingFrames.Length > 0)
+                {
+                    frames = KingFrames;
+                    fps = KingFps;
+                }
+                if (frames != null)
+                {
+                    piece = frames[0];
+                }
+                if (_cellAnimators[i] != null)
+                {
+                    _cellAnimators[i].Play(frames, fps);
+                }
+
                 _cellPieces[i].sprite = piece;
                 _cellPieces[i].enabled = (piece != null);
                 if (piece != null)
@@ -612,6 +661,17 @@ namespace ColorShiftKnight.Gameplay
                     float h = _cellSize[i].y * PieceHeightFactor(isObstacle, isKnight, isKing, isRelic);
                     float w = h * piece.rect.width / piece.rect.height;
                     _cellPieces[i].rectTransform.sizeDelta = new Vector2(w, h);
+                    if (_cellAnimators[i] != null)
+                    {
+                        if (frames != null)
+                        {
+                            _cellAnimators[i].SetScale(h / piece.rect.height);
+                        }
+                        else
+                        {
+                            _cellAnimators[i].SetScale(0f);
+                        }
+                    }
                 }
                 _cellButtons[i].interactable = isLegal;
             }
