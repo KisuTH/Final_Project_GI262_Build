@@ -10,6 +10,7 @@ namespace ColorShiftKnight.Core
         public const int Start = 30; // A6 (bottom-left)
         public const int Goal = 5;   // F1 (top-right)
         public const int MaxUndos = 3; // Undo can be used this many times in one level
+        public const int MaxLevels = 10;       // the game has 10 levels in total
         public const int EarlyHintLevels = 5; // levels 1-5 are the early levels
         public const int EarlyHints = 5;      // Hint uses per level in the early levels
         public const int LateHints = 3;       // Hint uses per level from level 6 on

@@ -448,6 +448,10 @@ namespace ColorShiftKnight.Gameplay
         {
             if (_paused) return;
             _levelNumber++;
+            if (_levelNumber > BoardConfig.MaxLevels)
+            {
+                _levelNumber = 1; // finished level 10: start again from level 1
+            }
             NewLevel();
         }
 
