@@ -103,7 +103,11 @@ namespace ColorShiftKnight.Gameplay
         {
             // Configure can run after OnEnable when added to an active object.
             if (label == null) label = GetComponentInChildren<UnityEngine.UI.Text>(true);
-            if (value != null && label != null) label.font = value;
+            if (value != null && label != null)
+            {
+                label.font = value;
+                label.fontStyle = FontStyle.Normal;
+            }
         }
 
         private void LocaleChanged(Locale _) { Refresh(); }
@@ -114,6 +118,7 @@ namespace ColorShiftKnight.Gameplay
             if (button == null || check == null) return;
             var operation = LocalizationSettings.InitializationOperation;
             bool ready = operation.IsDone && LocalizationSettings.SelectedLocale != null;
+            if (ready) font.LocaleOverride = LocalizationSettings.AvailableLocales.GetLocale(localeCode);
             button.interactable = ready;
             bool selected = ready && LocalizationSettings.SelectedLocale.Identifier.Code == localeCode;
             check.SetActive(selected);

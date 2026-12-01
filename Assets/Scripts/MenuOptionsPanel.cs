@@ -293,6 +293,13 @@ public sealed class MenuOptionsPanel : MonoBehaviour
 
     private void Awake()
     {
+        var canvas = GetComponentInParent<Canvas>();
+        if (canvas != null)
+        {
+            var scaler = canvas.rootCanvas.GetComponent<UnityEngine.UI.CanvasScaler>();
+            if (scaler != null)
+                scaler.screenMatchMode = UnityEngine.UI.CanvasScaler.ScreenMatchMode.Expand;
+        }
         panel.SetActive(false);
         BuildAudioRows();
         StyleBackButton();

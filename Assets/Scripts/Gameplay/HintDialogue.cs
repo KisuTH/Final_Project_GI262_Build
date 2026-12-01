@@ -159,6 +159,24 @@ namespace ColorShiftKnight.Gameplay
             ShowFrame(frame);
         }
 
+        private void LateUpdate()
+        {
+            // Painted-sheet coordinates can extend beyond a differently sized canvas.
+            KeepPlateInside(_firstPlate);
+            KeepPlateInside(_secondPlate);
+        }
+
+        private void KeepPlateInside(GameObject plate)
+        {
+            if (plate == null || !plate.activeSelf) return;
+            RectTransform rect = (RectTransform)plate.transform;
+            Rect bounds = ((RectTransform)transform).rect;
+            Vector2 position = rect.anchoredPosition;
+            position.x = Mathf.Clamp(position.x, 12f, Mathf.Max(12f, bounds.width - rect.rect.width - 12f));
+            position.y = Mathf.Clamp(position.y, 12f, Mathf.Max(12f, bounds.height - rect.rect.height - 12f));
+            rect.anchoredPosition = position;
+        }
+
         private void ShowFrame(int index)
         {
             if (_frames == null || index >= _frames.Length || _frames[index] == null)
