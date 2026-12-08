@@ -68,12 +68,14 @@ public static class SetupGameLocalization
         EditorUtility.SetDirty(strings);
         var assets = LocalizationEditorSettings.GetAssetTableCollection("GameUIAssets")
             ?? LocalizationEditorSettings.CreateAssetTableCollection("GameUIAssets", "Assets/Localization");
-        string fontGuid = AssetDatabase.AssetPathToGUID("Assets/Fonts/Sarabun-Regular.ttf");
+        string fontGuid = AssetDatabase.AssetPathToGUID("Assets/Fonts/Sriracha-Regular.ttf");
         var addressables = AddressableAssetSettingsDefaultObject.GetSettings(true);
         addressables.CreateOrMoveEntry(fontGuid, addressables.DefaultGroup);
+        string englishFontGuid = AssetDatabase.AssetPathToGUID("Assets/Fonts/Tinos-BoldItalic.ttf");
+        addressables.CreateOrMoveEntry(englishFontGuid, addressables.DefaultGroup);
         foreach (var table in assets.AssetTables)
         {
-            table.AddEntry("UIFont", fontGuid);
+            table.AddEntry("UIFont", table.LocaleIdentifier.Code == "en" ? englishFontGuid : fontGuid);
             LocalizationEditorSettings.SetPreloadTableFlag(table, true);
             EditorUtility.SetDirty(table);
         }

@@ -46,6 +46,10 @@ namespace ColorShiftKnight.Gameplay
             _text = textGo.AddComponent<Text>();
             _text.font = font;
             _text.fontSize = 28;
+            // Keep coordinates visible when the selected font has a taller line height.
+            _text.resizeTextForBestFit = true;
+            _text.resizeTextMinSize = 12;
+            _text.resizeTextMaxSize = 28;
             _text.fontStyle = FontStyle.Bold;
             _text.alignment = TextAnchor.MiddleCenter;
             _text.color = Color.white;
@@ -57,6 +61,12 @@ namespace ColorShiftKnight.Gameplay
         public void Show(string cellName, Vector2 position)
         {
             _text.text = cellName;
+            // The tooltip is centered on the canvas, so clamp its whole plate, not just its pivot.
+            Rect bounds = ((RectTransform)_rect.parent).rect;
+            float halfWidth = _rect.rect.width * 0.5f;
+            float halfHeight = _rect.rect.height * 0.5f;
+            position.x = Mathf.Clamp(position.x, bounds.xMin + halfWidth + 12f, bounds.xMax - halfWidth - 12f);
+            position.y = Mathf.Clamp(position.y, bounds.yMin + halfHeight + 12f, bounds.yMax - halfHeight - 12f);
             _rect.anchoredPosition = position;
             _root.SetActive(true);
         }

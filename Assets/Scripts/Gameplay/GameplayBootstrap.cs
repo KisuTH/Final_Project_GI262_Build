@@ -96,8 +96,8 @@ namespace ColorShiftKnight.Gameplay
         private void PositionMessage()
         {
             float eased = Mathf.SmoothStep(0f, 1f, _messageProgress);
-            // Anchored to the left edge, so the plate is fully offscreen at any aspect ratio.
-            _messagePlate.anchoredPosition = new Vector2(Mathf.Lerp(-250f, 230f, eased), 78f);
+            // Keep every status message inside the screen; progress only animates the helper.
+            _messagePlate.anchoredPosition = new Vector2(244f, 89f);
             if (_hintDialogue != null)
             {
                 RectTransform reactionRect = _reaction != null ? (RectTransform)_reaction.transform : null;
@@ -241,7 +241,7 @@ namespace ColorShiftKnight.Gameplay
             CanvasScaler scaler = canvasGo.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1920, 1080);
-            scaler.matchWidthOrHeight = 0.5f;
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
             _canvasGo = canvasGo;
             Transform root = canvasGo.transform;
 
@@ -435,8 +435,8 @@ namespace ColorShiftKnight.Gameplay
             _hintDialogue.Hide();
             if (_game.StartNewLevel(_levelNumber))
             {
-                _messageVisible = false;
-                _messageProgress = 0f;
+                _messageVisible = true;
+                _messageProgress = 1f;
                 PositionMessage();
                 GameLocalization.Set(_message, "NewLevelMessage");
             }

@@ -18,6 +18,7 @@ namespace ColorShiftKnight.Gameplay
 
         public static void Label(UnityEngine.UI.Text text, string english)
         {
+            ApplyFont(text);
             string key;
             switch (english)
             {
@@ -37,6 +38,14 @@ namespace ColorShiftKnight.Gameplay
                 default: return;
             }
             Set(text, key);
+        }
+
+        public static void ApplyFont(UnityEngine.UI.Text text)
+        {
+            // Language names use the font of the language they name, not the selected locale.
+            if (text.GetComponentInParent<LanguageChoiceButton>() != null) return;
+            if (text.GetComponent<LocalizedGameFont>() == null)
+                text.gameObject.AddComponent<LocalizedGameFont>();
         }
 
         public static void SelectLanguage(string code)

@@ -50,6 +50,10 @@ namespace ColorShiftKnight.Gameplay
             Text t = go.AddComponent<Text>();
             t.font = font;
             t.fontSize = FontSize;
+            // Localized fonts have different line heights; fit the entire coordinate in its box.
+            t.resizeTextForBestFit = true;
+            t.resizeTextMinSize = 12;
+            t.resizeTextMaxSize = FontSize;
             t.fontStyle = FontStyle.Bold;
             t.alignment = TextAnchor.MiddleCenter;
             t.color = LabelColor;

@@ -20,6 +20,16 @@ MonoBehaviour:
     m_ReadOnly: 0
     m_SerializedLabels: []
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e93f56e13694dada6ec8e2ad3751c6b
+    m_Address: Assets/Fonts/Tinos-BoldItalic.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e4738a12cb9c492db57f629beec44274
+    m_Address: Assets/Fonts/Sriracha-Regular.ttf
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 63103fcec166a184aaf3178223e863be, type: 2}
   m_SchemaSet:
